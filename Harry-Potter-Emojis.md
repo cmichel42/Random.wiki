@@ -1,14 +1,22 @@
+These Harry Potter "emojis" seem to be best viewed on iOS devices, particularly in iMessage or Safari.  They aren't actually emojis, but glyphs created by using various combining unicode characters:
+
+
 ⚯͛
 
 UTF-8: 0xE29AAF 0xCD9B
+
+This is the combination of these characters:
 
 U+26AF (UNMARRIED PARTNERSHIP SYMBOL) (⚯)
 
 U+035B (COMBINING ZIGZAG ABOVE) ()
 
+
 △⃒⃘
 
 UTF-8: 0xE296B3 0xE28392 0xE28398
+
+This is the combination of these characters:
 
 U+25B3 (WHITE UP-POINTING TRIANGLE) (△)
 
