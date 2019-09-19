@@ -24,10 +24,11 @@ U+20D2 (COMBINING LONG VERTICAL LINE OVERLAY)
 
 U+20D8 (COMBINING RING OVERLAY)
 
+## Other Possibilities
 
 After discovering these, it led me to question what else is possible...
 
-💩͛ (Poo with lightning)
-🤖͛ (Robot with lightning)
-🦄͛ (Unicorn with lightning)
+* 💩͛ (Poo with lightning)
+* 🤖͛ (Robot with lightning)
+* 🦄͛ (Unicorn with lightning)
 
