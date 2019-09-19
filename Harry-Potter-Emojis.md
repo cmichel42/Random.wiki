@@ -32,3 +32,4 @@ After discovering these, it led me to question what else is possible...
 * 🤖͛ (Robot with lightning)
 * 🦄͛ (Unicorn with lightning)
 
+![](https://www.dropbox.com/s/kjsod0fesdgdl2x/Photo%20Sep%2019%2C%203%2023%2002%20PM.png?dl=0)
